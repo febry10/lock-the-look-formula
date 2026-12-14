@@ -32,7 +32,9 @@ numbered steps plus a reuse rule:
    (face drift, voice shift, flicker, jump cut, audio pops).
 
 **SWAP rule:** to reuse the formula for another story, replace only the
-MARA character block; steps 1–6 stay unchanged.
+MARA character block; steps 1–6 stay unchanged. A new character needs the
+same five anchors (face, hair, outfit, palette, proportions) or the LOCK
+TEST in step 3 has nothing to check against.
 
 ## Run
 
